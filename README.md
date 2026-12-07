@@ -40,19 +40,10 @@ Passei 4 meses em Jacksonville, na Flórida, num intercâmbio de estudos, e tenh
 <!-- ================= PROJETOS ================= -->
 ### `> projetos`
 
-<p align="center">
-  <a href="https://github.com/Muale-0/cidade-em-dia">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Muale-0&repo=cidade-em-dia&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&hide_border=true" alt="Cidade em Dia"/>
-  </a>
-  <a href="https://github.com/Muale-0/Muale-0.github.io">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Muale-0&repo=Muale-0.github.io&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&hide_border=true" alt="Portfólio"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://global-solution-2-sem-psi.vercel.app/">🏙️ Cidade em Dia no ar</a> ·
-  <a href="https://muale-0.github.io">🌐 Portfólio no ar</a>
-</p>
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| 🏙️ **[Cidade em Dia](https://github.com/Muale-0/cidade-em-dia)** · [ver no ar](https://global-solution-2-sem-psi.vercel.app/) | Plataforma de zeladoria urbana para São Paulo: moradores registram problemas da cidade e a gestão pública acompanha cada caso. Projeto em equipe da Global Solution FIAP, em que fui responsável pela maior parte do desenvolvimento. | React · TypeScript · Tailwind · Vitest |
+| 🌐 **[Portfólio](https://github.com/Muale-0/Muale-0.github.io)** · [ver no ar](https://muale-0.github.io) | Meu site pessoal, com projetos e contato. | HTML · CSS |
 
 <br>
 
@@ -60,20 +51,7 @@ Passei 4 meses em Jacksonville, na Flórida, num intercâmbio de estudos, e tenh
 ### `> github`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muale-0&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&hide_title=false&rank_icon=github" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muale-0&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&langs_count=6" alt="Top Languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Muale-0&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=21262d" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Muale-0&bg_color=0d1117&color=c9d1d9&line=39d353&point=c9d1d9&area=true&area_color=39d353&hide_border=true&custom_title=atividade" alt="Activity Graph"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Muale-0&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=6" alt="Trophies"/>
 </p>
 
 <br>
