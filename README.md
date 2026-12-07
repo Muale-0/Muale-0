@@ -43,6 +43,7 @@ Passei 4 meses em Jacksonville, na Flórida, num intercâmbio de estudos, e tenh
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
 | 🏙️ **[Cidade em Dia](https://github.com/Muale-0/cidade-em-dia)** · [ver no ar](https://cidade-em-dia-sp.vercel.app/) | Plataforma de zeladoria urbana para São Paulo: moradores registram problemas da cidade e a gestão pública acompanha cada caso. Projeto em equipe da Global Solution FIAP, em que fui responsável pela maior parte do desenvolvimento. | React · TypeScript · Tailwind · Vitest |
+| 🚗 **[AutoAssist IA](https://github.com/Muale-0/Autoassist)** | Assistente automotivo multimodal com vários agentes de IA: analisa texto, foto do painel, áudio e telemetria OBD-II e responde com nível de urgência e próximos passos. | Python · Gemini · Streamlit · pytest |
 | 🌐 **[Portfólio](https://github.com/Muale-0/Muale-0.github.io)** · [ver no ar](https://muale-0.github.io) | Meu site pessoal, com projetos e contato. | HTML · CSS |
 
 <br>
