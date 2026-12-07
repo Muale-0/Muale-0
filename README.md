@@ -25,7 +25,7 @@ Passei 4 meses em Jacksonville, na Flórida, num intercâmbio de estudos, e tenh
 ### `> tecnologias`
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,git,github&theme=dark" alt="Tecnologias"/>
+  <img src="https://skillicons.dev/icons?i=java,python,react,ts,tailwind,html,css,git,github&theme=dark" alt="Tecnologias"/>
 </p>
 
 <p align="left">
@@ -41,27 +41,18 @@ Passei 4 meses em Jacksonville, na Flórida, num intercâmbio de estudos, e tenh
 ### `> projetos`
 
 <p align="center">
+  <a href="https://github.com/Muale-0/cidade-em-dia">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Muale-0&repo=cidade-em-dia&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&hide_border=true" alt="Cidade em Dia"/>
+  </a>
   <a href="https://github.com/Muale-0/Muale-0.github.io">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Muale-0&repo=Muale-0.github.io&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&hide_border=true" alt="Portfólio"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://muale-0.github.io">🌐 Ver o site no ar</a>
+  <a href="https://global-solution-2-sem-psi.vercel.app/">🏙️ Cidade em Dia no ar</a> ·
+  <a href="https://muale-0.github.io">🌐 Portfólio no ar</a>
 </p>
-
-<!--
-  Quando tiver projetos, apague este comentário e troque NOME-DO-REPO pelo nome do repositório:
-
-<p align="center">
-  <a href="https://github.com/Muale-0/NOME-DO-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Muale-0&repo=NOME-DO-REPO&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&hide_border=true" alt="Projeto"/>
-  </a>
-  <a href="https://github.com/Muale-0/NOME-DO-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Muale-0&repo=NOME-DO-REPO&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&hide_border=true" alt="Projeto"/>
-  </a>
-</p>
--->
 
 <br>
 
